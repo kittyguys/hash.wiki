@@ -1,6 +1,6 @@
-## ユーザー登録
+## SIGNUP
 #### route  
-*POST* `/login`
+*POST* `/signup`
 #### body
 ```:json
 {
