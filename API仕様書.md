@@ -63,9 +63,26 @@
     }
 ]
 ```
+## GET USER INFO BY UID
+#### route  
+*GET* `/users/{id}`
+#### body
+```:json
+{
+  "name": "string",
+}
+```
+#### response
+200
+```
+{
+  "uid":  string,
+  "name": string,
+  "tags": []string,
+```
 ## GET UID BY TAG
 #### route  
-*POST* `/tags` **Will be changed**
+*GET* `/tags` **Will be changed**
 #### body
 ```:json
 {
