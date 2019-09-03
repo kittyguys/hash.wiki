@@ -78,7 +78,8 @@
 {
   "uid":  string,
   "name": string,
-  "tags": []string,
+  "tags": []string
+}
 ```
 ## GET UID BY TAG
 #### route  
