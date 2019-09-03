@@ -53,15 +53,9 @@
 #### response
 200
 ```
-[
-    {
-        "ID": 1,
-        "CreatedAt": "2019-09-02T01:03:40+09:00",
-        "UpdatedAt": "2019-09-02T01:03:40+09:00",
-        "DeletedAt": null,
-        "name": "fat"
-    }
-]
+{
+  []Tag
+}
 ```
 ## GET USER INFO BY UID
 #### route  
