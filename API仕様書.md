@@ -65,7 +65,7 @@
 ```
 ## GET UID BY TAG
 #### route  
-*POST* `/tags`
+*POST* `/tags` **Will be changed**
 #### body
 ```:json
 {
