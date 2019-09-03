@@ -63,3 +63,22 @@
     }
 ]
 ```
+## GET UID BY TAG
+#### route  
+*POST* `/tags`
+#### body
+```:json
+{
+  "name": "string",
+}
+```
+#### response
+200
+```
+{
+    "uid": [
+        "bln7afcllhcmf70q1d5g",
+        "bln7aecllhcmf70q1d50"
+    ]
+}
+```
