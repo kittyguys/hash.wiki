@@ -42,7 +42,7 @@
 ```
 ## ADD TAG
 #### route  
-*POST* `/tag/create`
+*POST* `/tags/create`
 #### body
 ```:json
 {
