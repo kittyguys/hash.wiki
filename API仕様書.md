@@ -60,12 +60,6 @@
 ## GET USER INFO BY UID
 #### route  
 *GET* `/users/{id}`
-#### body
-```:json
-{
-  "name": "string",
-}
-```
 #### response
 200
 ```
