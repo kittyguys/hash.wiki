@@ -40,48 +40,6 @@ Status: 200 OK
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZG1pbiI6dHJ1ZSwiZXhwIjoxNTY4NzI4NjQyLCJpYXQiOiIyMDE5LTA5LTE2VDIyOjU3OjIyLjE1NDMxOSswOTowMCIsIm5hbWUiOiJuYW1lIiwic3ViIjoiYmxzaHBpY2xsaGNsbGdxM2szYzAifQ.V3Yk1zPG_OMYu-8XTmKcml_wc-kIu0JPFVLn8OjhaLM"
 }
 ```
-## Create a tag
-```
-POST /tags
-```
-**Parameters**  
-
-|Name|Type|Description|
-|---|---|---|
-|uid|string|-|
-|tag|string|-|
-
-**Response**  
-```
-Status: 200 OK
-
-[
-    {
-        "ID": 20,
-        "CreatedAt": "2019-09-16T23:54:16+09:00",
-        "UpdatedAt": "2019-09-16T23:54:16+09:00",
-        "DeletedAt": null,
-        "name": "BBB",
-        "Users": null
-    },
-    {
-        "ID": 21,
-        "CreatedAt": "2019-09-16T23:54:21+09:00",
-        "UpdatedAt": "2019-09-16T23:54:21+09:00",
-        "DeletedAt": null,
-        "name": "BBB",
-        "Users": null
-    },
-    {
-        "ID": 22,
-        "CreatedAt": "2019-09-16T23:54:29+09:00",
-        "UpdatedAt": "2019-09-16T23:54:29+09:00",
-        "DeletedAt": null,
-        "name": "CCC",
-        "Users": null
-    }
-]
-```
 ## Get a user
 ```
 GET /users/:id
@@ -137,15 +95,52 @@ Status: 200 OK
     "uid": "bln7aecllhcmf70q1d50"
 }
 ```
-## List user tags
+## Create a tag
 ```
-GET /tags/:name/users
+POST /tags
 ```
 **Parameters**  
 
 |Name|Type|Description|
 |---|---|---|
-|name|string|-|
+|uid|string|-|
+|tag|string|-|
+
+**Response**  
+```
+Status: 200 OK
+
+[
+    {
+        "ID": 20,
+        "CreatedAt": "2019-09-16T23:54:16+09:00",
+        "UpdatedAt": "2019-09-16T23:54:16+09:00",
+        "DeletedAt": null,
+        "name": "BBB",
+        "Users": null
+    },
+    {
+        "ID": 21,
+        "CreatedAt": "2019-09-16T23:54:21+09:00",
+        "UpdatedAt": "2019-09-16T23:54:21+09:00",
+        "DeletedAt": null,
+        "name": "BBB",
+        "Users": null
+    },
+    {
+        "ID": 22,
+        "CreatedAt": "2019-09-16T23:54:29+09:00",
+        "UpdatedAt": "2019-09-16T23:54:29+09:00",
+        "DeletedAt": null,
+        "name": "CCC",
+        "Users": null
+    }
+]
+```
+## List user tags
+```
+GET /tags/:name/users
+```
 
 **Response**  
 ```
