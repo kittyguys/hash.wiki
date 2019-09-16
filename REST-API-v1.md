@@ -38,47 +38,117 @@ Status: 200 OK
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZG1pbiI6dHJ1ZSwiZXhwIjoxNTY4NzI4NjQyLCJpYXQiOiIyMDE5LTA5LTE2VDIyOjU3OjIyLjE1NDMxOSswOTowMCIsIm5hbWUiOiJuYW1lIiwic3ViIjoiYmxzaHBpY2xsaGNsbGdxM2szYzAifQ.V3Yk1zPG_OMYu-8XTmKcml_wc-kIu0JPFVLn8OjhaLM"
 }
 ```
-## ADD TAG
-#### route  
-*POST* `/tags/create`
-#### body
-```:json
+## Create a tag
+```
+POST /tags
+```
+**Parameters**  
+
+|Name|Type|Description|
+|---|---|---|
+|uid|string|-|
+|tag|string|-|
+
+**Response**  
+```
+Status: 200 OK
+
+[
+    {
+        "ID": 20,
+        "CreatedAt": "2019-09-16T23:54:16+09:00",
+        "UpdatedAt": "2019-09-16T23:54:16+09:00",
+        "DeletedAt": null,
+        "name": "BBB",
+        "Users": null
+    },
+    {
+        "ID": 21,
+        "CreatedAt": "2019-09-16T23:54:21+09:00",
+        "UpdatedAt": "2019-09-16T23:54:21+09:00",
+        "DeletedAt": null,
+        "name": "BBB",
+        "Users": null
+    },
+    {
+        "ID": 22,
+        "CreatedAt": "2019-09-16T23:54:29+09:00",
+        "UpdatedAt": "2019-09-16T23:54:29+09:00",
+        "DeletedAt": null,
+        "name": "CCC",
+        "Users": null
+    }
+]
+```
+## Get a user
+```
+GET /users/:id
+```
+**Response**  
+```
+Status: 200 OK
+
 {
-  "uid": "string",
-  "name": "string",
+    "name": "admin",
+    "tags": [
+        {
+            "ID": 6,
+            "CreatedAt": "2019-09-03T23:55:36+09:00",
+            "UpdatedAt": "2019-09-03T23:55:36+09:00",
+            "DeletedAt": null,
+            "name": "Tag",
+            "Users": null
+        },
+        {
+            "ID": 7,
+            "CreatedAt": "2019-09-03T23:55:37+09:00",
+            "UpdatedAt": "2019-09-03T23:55:37+09:00",
+            "DeletedAt": null,
+            "name": "Tag",
+            "Users": null
+        },
+        {
+            "ID": 8,
+            "CreatedAt": "2019-09-04T00:27:37+09:00",
+            "UpdatedAt": "2019-09-04T00:27:37+09:00",
+            "DeletedAt": null,
+            "name": "HA",
+            "Users": null
+        },
+        {
+            "ID": 9,
+            "CreatedAt": "2019-09-04T00:29:10+09:00",
+            "UpdatedAt": "2019-09-04T00:29:10+09:00",
+            "DeletedAt": null,
+            "name": "HA",
+            "Users": null
+        },
+        {
+            "ID": 10,
+            "CreatedAt": "2019-09-04T02:40:56+09:00",
+            "UpdatedAt": "2019-09-04T02:40:56+09:00",
+            "DeletedAt": null,
+            "name": "HA",
+            "Users": null
+        }
+    ],
+    "uid": "bln7aecllhcmf70q1d50"
 }
 ```
-#### response
-200
+## List user tags
 ```
-{
-  []Tag
-}
+GET /tags/:name/users
 ```
-## GET USER INFO BY UID
-#### route  
-*GET* `/users/{id}`
-#### response
-200
+**Parameters**  
+
+|Name|Type|Description|
+|---|---|---|
+|name|string|-|
+
+**Response**  
 ```
-{
-  "uid":  string,
-  "name": string,
-  "tags": []string
-}
-```
-## GET UID BY TAG
-#### route  
-*GET* `/tags` **Will be changed**
-#### body
-```:json
-{
-  "name": "string",
-}
-```
-#### response
-200
-```
+Status: 200 OK
+
 {
     "uid": [
         "bln7afcllhcmf70q1d5g",
