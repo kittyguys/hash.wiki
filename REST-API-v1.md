@@ -8,7 +8,8 @@ POST /signup
 
 |Name|Type|Description|
 |---|---|---|
-|name|string|-|
+|hashID|string|-|
+|displayName|string|-|
 |email|string|-|
 |password|string|-|
 
@@ -28,7 +29,8 @@ POST /signin
 
 |Name|Type|Description|
 |---|---|---|
-|name|string|-|
+|hashID|string|-|
+|displayName|string|-|
 |email|string|-|
 |password|string|-|
 
