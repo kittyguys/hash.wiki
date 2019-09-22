@@ -21,9 +21,9 @@ Status: 200 OK
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZG1pbiI6dHJ1ZSwiZXhwIjoxNTY4NzI4NjQyLCJpYXQiOiIyMDE5LTA5LTE2VDIyOjU3OjIyLjE1NDMxOSswOTowMCIsIm5hbWUiOiJuYW1lIiwic3ViIjoiYmxzaHBpY2xsaGNsbGdxM2szYzAifQ.V3Yk1zPG_OMYu-8XTmKcml_wc-kIu0JPFVLn8OjhaLM"
 }
 ```
-## SIGN IN
+## LOG IN
 ```
-POST /signin
+POST /login
 ```
 **Parameters**  
 
