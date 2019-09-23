@@ -1,4 +1,4 @@
-[WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72)を参考
+[WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72)
 
 ## SIGN UP
 ```
@@ -99,45 +99,38 @@ Status: 200 OK
 ```
 ## Create a tag
 ```
-POST /tags
+POST /users/:id/tags
 ```
 **Parameters**  
 
 |Name|Type|Description|
 |---|---|---|
-|uid|string|-|
-|tag|string|-|
+|tags|string|将来的にタグの配列で追加出来るようにする|
 
 **Response**  
 ```
 Status: 200 OK
 
-[
-    {
-        "ID": 20,
-        "CreatedAt": "2019-09-16T23:54:16+09:00",
-        "UpdatedAt": "2019-09-16T23:54:16+09:00",
-        "DeletedAt": null,
-        "name": "BBB",
-        "Users": null
-    },
-    {
-        "ID": 21,
-        "CreatedAt": "2019-09-16T23:54:21+09:00",
-        "UpdatedAt": "2019-09-16T23:54:21+09:00",
-        "DeletedAt": null,
-        "name": "BBB",
-        "Users": null
-    },
-    {
-        "ID": 22,
-        "CreatedAt": "2019-09-16T23:54:29+09:00",
-        "UpdatedAt": "2019-09-16T23:54:29+09:00",
-        "DeletedAt": null,
-        "name": "CCC",
-        "Users": null
-    }
-]
+{
+    "tags": [
+        {
+            "ID": 1,
+            "CreatedAt": "2019-09-23T22:51:20+09:00",
+            "UpdatedAt": "2019-09-23T22:51:20+09:00",
+            "DeletedAt": null,
+            "name": "tag1",
+            "Subtags": null
+        },
+        {
+            "ID": 2,
+            "CreatedAt": "2019-09-23T22:51:43+09:00",
+            "UpdatedAt": "2019-09-23T22:51:43+09:00",
+            "DeletedAt": null,
+            "name": "tag1",
+            "Subtags": null
+        }
+    ]
+}
 ```
 ## List user tags
 ```
