@@ -97,7 +97,7 @@ Status: 200 OK
     "uid": "bln7aecllhcmf70q1d50"
 }
 ```
-## Create a tag
+## Add tag(s) to a user
 ```
 POST /users/:id/tags
 ```
