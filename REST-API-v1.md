@@ -136,7 +136,26 @@ Status: 200 OK
             "displayName": "testName",
             "email": "me@",
             "password": "$2a$04$QjWL4TlwD0hQguz7HXDMA.FykpQ92i0RJ4hustk2iSVg53PUMxQeO",
-            "Tags": null
+            "Tags": [
+                {
+                    "ID": 1,
+                    "CreatedAt": "2019-09-24T23:14:55+09:00",
+                    "UpdatedAt": "2019-09-24T23:14:55+09:00",
+                    "DeletedAt": null,
+                    "name": "tag1",
+                    "Users": null,
+                    "Subtags": null
+                },
+                {
+                    "ID": 2,
+                    "CreatedAt": "2019-09-24T23:42:18+09:00",
+                    "UpdatedAt": "2019-09-24T23:42:18+09:00",
+                    "DeletedAt": null,
+                    "name": "tag2",
+                    "Users": null,
+                    "Subtags": null
+                }
+            ]
         }
     ]
 }
