@@ -51,50 +51,34 @@ GET /users/:id
 Status: 200 OK
 
 {
-    "name": "admin",
+    "displayName": "justin",
+    "hashID": "testID",
     "tags": [
         {
-            "ID": 6,
-            "CreatedAt": "2019-09-03T23:55:36+09:00",
-            "UpdatedAt": "2019-09-03T23:55:36+09:00",
+            "ID": 1,
+            "CreatedAt": "2019-09-23T22:51:20+09:00",
+            "UpdatedAt": "2019-09-23T22:51:20+09:00",
             "DeletedAt": null,
-            "name": "Tag",
-            "Users": null
+            "name": "tag1",
+            "Subtags": null
         },
         {
-            "ID": 7,
-            "CreatedAt": "2019-09-03T23:55:37+09:00",
-            "UpdatedAt": "2019-09-03T23:55:37+09:00",
+            "ID": 2,
+            "CreatedAt": "2019-09-23T22:51:43+09:00",
+            "UpdatedAt": "2019-09-23T22:51:43+09:00",
             "DeletedAt": null,
-            "name": "Tag",
-            "Users": null
+            "name": "tag1",
+            "Subtags": null
         },
         {
-            "ID": 8,
-            "CreatedAt": "2019-09-04T00:27:37+09:00",
-            "UpdatedAt": "2019-09-04T00:27:37+09:00",
+            "ID": 3,
+            "CreatedAt": "2019-09-23T23:37:55+09:00",
+            "UpdatedAt": "2019-09-23T23:37:55+09:00",
             "DeletedAt": null,
-            "name": "HA",
-            "Users": null
-        },
-        {
-            "ID": 9,
-            "CreatedAt": "2019-09-04T00:29:10+09:00",
-            "UpdatedAt": "2019-09-04T00:29:10+09:00",
-            "DeletedAt": null,
-            "name": "HA",
-            "Users": null
-        },
-        {
-            "ID": 10,
-            "CreatedAt": "2019-09-04T02:40:56+09:00",
-            "UpdatedAt": "2019-09-04T02:40:56+09:00",
-            "DeletedAt": null,
-            "name": "HA",
-            "Users": null
+            "name": "tag2",
+            "Subtags": null
         }
-    ],
-    "uid": "bln7aecllhcmf70q1d50"
+    ]
 }
 ```
 ## Add tag(s) to a user
