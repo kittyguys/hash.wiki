@@ -126,9 +126,18 @@ GET /tags/:name/users
 Status: 200 OK
 
 {
-    "uid": [
-        "bln7afcllhcmf70q1d5g",
-        "bln7aecllhcmf70q1d50"
+    "users": [
+        {
+            "ID": 1,
+            "CreatedAt": "2019-09-24T23:14:22+09:00",
+            "UpdatedAt": "2019-09-24T23:14:22+09:00",
+            "DeletedAt": null,
+            "hashID": "testID",
+            "displayName": "testName",
+            "email": "me@",
+            "password": "$2a$04$QjWL4TlwD0hQguz7HXDMA.FykpQ92i0RJ4hustk2iSVg53PUMxQeO",
+            "Tags": null
+        }
     ]
 }
 ```
