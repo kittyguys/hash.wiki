@@ -30,7 +30,6 @@ POST /login
 |Name|Type|Description|
 |---|---|---|
 |loginID|string|-|
-|email|string|-|
 |password|string|-|
 
 **Response**  
