@@ -29,8 +29,7 @@ POST /login
 
 |Name|Type|Description|
 |---|---|---|
-|hashID|string|-|
-|displayName|string|-|
+|loginID|string|-|
 |email|string|-|
 |password|string|-|
 
