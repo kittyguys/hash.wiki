@@ -21,5 +21,7 @@ const Child = styled(BaseChild)`
 ### font-size
 * rem を使用する
 * 16px で表示する場合は `1.6rem` となる（ルートの font-size が 62.5% のため）
+### 数値
+* `width, height, padding, margin` は基本的に 4 の倍数とする
 ### margin
 * marginは基本的に親側で設定するため汎用コンポーネントにはmarginを設定しない
